@@ -1,0 +1,7 @@
+# ignore environment
+env
+env/
+
+# ignore env files
+.env
+
